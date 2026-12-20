@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Samrat Chowdhury, research portfolio</title><style>body{font-family:Arial,Helvetica,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222}
+h1{font-size:1.6rem}h2{font-size:1.25rem;margin-top:2rem;border-bottom:1px solid #ccc}
+table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{border:1px solid #bbb;padding:.4rem .5rem;vertical-align:top;text-align:left}
+th{background:#f0f0f0}a{color:#0645ad}</style></head><body>
+<h1>Samrat Chowdhury: research portfolio</h1>
+<p>Application for the PhD Position Multi-Agent Systems for Human-Building Coordination (HBC), TU Delft.</p>
+<p>Contact: schowdhury34@gmail.com | <a href="https://github.com/schowdhury34">github.com/schowdhury34</a></p>
+<h2>Profile</h2>
+<ul>
+<li><strong>Master's degree:</strong> M.Tech in Artificial Intelligence (degree awarded June 2026), CGPA 7.88/10</li>
+<li><strong>Discipline:</strong> Artificial Intelligence and Data Science</li>
+<li><strong>University:</strong> Indian Institute of Technology (IIT) Jodhpur, India</li>
+<li><strong>Thesis title:</strong> Data-Centric Bank Customer Churn Prediction (supervisor: Dr. Nishant Kumar; grade A)</li>
+<li><strong>Earliest possible starting date:</strong> three months after an offer (my notice period at Punjab National Bank)</li>
+</ul>
+<h2>Motivation</h2>
+<p>For 11 years I have kept national payment systems running at Punjab National Bank. These systems have many parts, run all day and night, and serve people who never see them. When something goes wrong, someone has to find out which part caused it and explain why. A building is a similar system: heating, ventilation, lighting and shading all interact, and the occupants feel the result. In my M.Tech I built a multi-agent assistant in which a planner hands tasks to specialised agents and every step is visible to the user, and I explained my thesis model's predictions with SHAP. HBC brings these two interests together: agents that act on a real system, take occupants' feedback into account and can explain what they propose. Dr. Soman's paper on control rooms as human interfaces to digital twins (Automation in Construction, 2025) asks a question I care about: how people and a digital twin share decisions. My skills apply to the built environment in three ways. I can build and test agent software. I am used to data from systems that run continuously and sometimes fail. And I know how to take a prototype through testing and audit into live use. In year one I will study building physics and simulation through graduate school courses.</p>
+<h2>Technical skills</h2>
+<table><thead><tr><th>Language, framework, or tool</th><th>Past project</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>Python</td><td>Thesis (churn prediction), RAG assistant, Cognivia agents, federated learning</td><td><a href="https://github.com/schowdhury34/bank-customer-churn-prediction">Thesis code</a>, <a href="https://github.com/schowdhury34/rbi-rag">RAG code</a></td></tr>
+<tr><td>LangGraph, LangChain (agents, tool calling)</td><td>Cognivia multi-agent research assistant: planner, research, coder and reporter agents as a LangGraph state machine</td><td>Team repository, not public; I can show it on request</td></tr>
+<tr><td>PyTorch</td><td>Federated learning with FedAvg on CIFAR-10; neural network training on GPU</td><td>Course projects at IIT Jodhpur; code on request</td></tr>
+<tr><td>scikit-learn, XGBoost, LightGBM, SHAP</td><td>Thesis: five classifiers, stacking ensemble, SHAP explanations, cost-based decision threshold</td><td><a href="https://github.com/schowdhury34/bank-customer-churn-prediction">Thesis code</a>, <a href="https://doi.org/10.1109/NELeX69209.2026.11590172">IEEE paper</a></td></tr>
+<tr><td>Retrieval: ChromaDB, BM25, embeddings, re-ranking, RAGAS</td><td>RBI Circular Assistant: answers compliance questions from regulatory text, with citations; evaluated with RAGAS</td><td><a href="https://github.com/schowdhury34/rbi-rag">Code</a>, <a href="https://rbi-circular-assistant.streamlit.app">Live app</a></td></tr>
+<tr><td>CUDA (CuPy RawKernel)</td><td>2D heat equation: 5-point stencil on a 1024 x 1024 grid, 1020 times faster than CPU (group assignment)</td><td>GPU Programming course, IIT Jodhpur; code on request</td></tr>
+<tr><td>Git, GitHub, Streamlit Cloud, Hugging Face Hub</td><td>Deployment of the RAG assistant; fixed a cloud start-up failure by loading pre-computed embeddings</td><td><a href="https://rbi-circular-assistant.streamlit.app">Live app</a></td></tr>
+<tr><td>Linux, OpenShift, Redis, RabbitMQ, Oracle</td><td>Payment systems at Punjab National Bank: Finacle Payments migration to OpenShift; Redis and RabbitMQ virtual machines</td><td>Work experience; experience certificate on request</td></tr>
+</tbody></table>
+<h2>Experience and fit</h2>
+<table><thead><tr><th>Requirement or research activity</th><th>Experience and contribution</th><th>Evidence</th></tr></thead><tbody>
+<tr><td>Multi-agent systems, agentic AI</td><td>Wrote the base ReAct agent class and all four agents of Cognivia, routed by a planner in LangGraph, with visible execution traces</td><td>Team repository, on request</td></tr>
+<tr><td>Machine learning, model training</td><td>Thesis: feature engineering, rebalancing ablation (+16.7 points recall), five classifiers, ensembles, threshold tuning (recall 0.948)</td><td><a href="https://github.com/schowdhury34/bank-customer-churn-prediction">Thesis code</a>, <a href="https://doi.org/10.1109/NELeX69209.2026.11590172">IEEE paper</a></td></tr>
+<tr><td>Explainable AI</td><td>SHAP global and per-customer explanations in my thesis, so a retention team can see why a customer is flagged</td><td><a href="https://github.com/schowdhury34/bank-customer-churn-prediction">Thesis code</a></td></tr>
+<tr><td>Traceable, grounded outputs</td><td>RAG assistant cites the source circular for every answer; RAGAS faithfulness 0.500 showed where answers went beyond evidence</td><td><a href="https://github.com/schowdhury34/rbi-rag">Code</a></td></tr>
+<tr><td>Reinforcement learning</td><td>Coursework only: Q-learning, softmax policy learning and epsilon-greedy exploration in Advanced Artificial Intelligence</td><td>M.Tech transcript</td></tr>
+<tr><td>Graph neural networks</td><td>Coursework only: graph neural networks in the Deep Learning module</td><td>M.Tech transcript</td></tr>
+<tr><td>Knowledge graphs</td><td>No direct experience. Closest work: indexing and retrieving structured regulatory documents in my RAG assistant</td><td><a href="https://github.com/schowdhury34/rbi-rag">Code</a></td></tr>
+<tr><td>Physics-based simulation</td><td>Group assignment: GPU simulation of the 2D heat equation; no building simulation experience yet</td><td>GPU Programming course</td></tr>
+<tr><td>Software engineering: testing, deployment</td><td>Live RAG app; at the bank, user acceptance testing, security audits and disaster recovery drills before every go-live</td><td><a href="https://rbi-circular-assistant.streamlit.app">Live app</a></td></tr>
+<tr><td>Hardware-software integration</td><td>Set up hardware security modules, servers and databases for the bank's UPI system, then migrated and ran it</td><td>Work experience</td></tr>
+<tr><td>Systems that run continuously and fail</td><td>Ran UPI (327.57 million transactions a month) and NEFT, RTGS, NACH; wrote automatic DataGuard replication-lag alerts</td><td>Work experience</td></tr>
+<tr><td>Smart building automation</td><td>No experience</td><td>None</td></tr>
+<tr><td>Work across disciplines and countries</td><td>Coordinated the national payments body, vendors and five regional banks; testing for the bank's UK and Bhutan operations</td><td>Work experience</td></tr>
+</tbody></table>
+<h2>Selected work and code</h2>
+<table><thead><tr><th>Project or publication</th><th>Individual contribution</th><th>Link to work or code</th></tr></thead><tbody>
+<tr><td>S. Chowdhury, N. Kumar, "A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing," IEEE NELEX 2026</td><td>First author: feature engineering, class rebalancing and classifier benchmark from my thesis; presented the paper at the conference</td><td><a href="https://doi.org/10.1109/NELeX69209.2026.11590172">DOI 10.1109/NELeX69209.2026.11590172</a></td></tr>
+<tr><td>M.Tech thesis: data-centric churn prediction</td><td>All of it: data, features, models, ensembles, SHAP explanations, cost-based threshold</td><td><a href="https://github.com/schowdhury34/bank-customer-churn-prediction">Code</a></td></tr>
+<tr><td>RBI Circular Assistant (RAG)</td><td>Crawler, ingestion, retrieval pipeline and evaluation; the user interface was built by a teammate</td><td><a href="https://github.com/schowdhury34/rbi-rag">Code</a>, <a href="https://rbi-circular-assistant.streamlit.app">Live app</a></td></tr>
+<tr><td>Cognivia multi-agent assistant (team of 5)</td><td>Base agent class and the planner, research, coder and reporter agents</td><td>Team repository is not public; I can share the code during an interview</td></tr>
+</tbody></table>
+</body></html>
